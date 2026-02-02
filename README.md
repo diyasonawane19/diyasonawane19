@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Harshad More
+# 👋 Hi, I'm Diya Sonawane 
 
 ### 🚀 Full Stack Developer | MERN | Android | AI/ML
 
@@ -8,7 +8,7 @@
 - 🔭 Currently working on SMARTFINANCER App
 - 🌱 Learning React, MongoDB & AI/ML
 - 💬 Ask me about Web Dev & Android
-- 📫 Email: yourmail@gmail.com
+- 📫 Email: diyasonawane19@gmail.com
 
 ---
 
