@@ -1,11 +1,11 @@
 # 👋 Hi, I'm Diya Sonawane 
 
-### 🚀 Full Stack Developer | MERN | Android | AI/ML
+### 🚀 Full Stack Developer | Java full stack  | Android | AI/ML
 
 ---
 
 ## 🙋 About Me
-- 🔭 Currently working on SMARTFINANCER App
+- 🔭 Currently working on fuel fullfilling project
 - 🌱 Learning React, MongoDB & AI/ML
 - 💬 Ask me about Web Dev & Android
 - 📫 Email: diyasonawane19@gmail.com
@@ -13,9 +13,9 @@
 ---
 
 ## 🤝 Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)](yourlink)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin)]([yourlink](https://www.linkedin.com/in/diya-sonawane-ds05/))
 [![Instagram](https://img.shields.io/badge/Instagram-red?style=for-the-badge&logo=instagram)](yourlink)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:yourmail@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](mailto:diyasonawane19@gmail.com)
 
 ---
 
