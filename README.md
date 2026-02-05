@@ -8,7 +8,7 @@
 - 🔭 Currently working on fuel fullfilling project
 - 🌱 Learning React, MongoDB & AI/ML
 - 💬 Ask me about Web Dev & Android
-- 📫 Email: diyasonawane19@gmail.com
+- 📫 Email: diyasonawane21@gmail.com
 
 ---
 
